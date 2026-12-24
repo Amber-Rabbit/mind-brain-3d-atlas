@@ -1,5 +1,19 @@
 # Mind–Brain 3D Atlas · 心脑 3D 图谱
 
+## Data Provenance & Independence Disclaimer
+
+> **100% Independent Personal Open-Source Project · Strictly Non-Clinical**
+>
+> - This repository is an independent personal educational and research-visualization project created solely for academic study and interactive portfolio demonstration.
+> - **Zero proprietary, employer, company, institutional, clinical, or patient data** is used anywhere in this repository, its datasets, or its demos.
+> - All content is compiled exclusively from **public open-source literature, published academic benchmarks, open anatomical templates (FreeSurfer `fsaverage5`), and schematic educational coordinates**.
+> - **Strictly non-clinical:** Not intended for medical diagnosis, treatment, or clinical decision-making.
+>
+> **Public Data & Reference Sources:**
+> - Planum Atlas (visual & structural inspiration): https://planumatlas.com/
+> - Crossref Public DOI Registry (all 24 peer-reviewed citations verified): https://www.crossref.org/
+> - FreeSurfer `fsaverage5` open educational cortical surface template
+
 **Interactive 3D psychology & psychiatry brain-circuit explorer** · **心理学与精神医学脑环路交互式 3D 探索**
 
 A personal project by **Amber Hu** ([@Amber-Rabbit](https://github.com/Amber-Rabbit)). This repository holds a clean, bilingual (English / 中文) dataset — 6 functional brain systems, 12 canonical mind–brain regions, 4 white-matter pathways and 3 guided tours — designed to drive a Three.js / WebGL 3D brain explorer on Amber's personal website.
